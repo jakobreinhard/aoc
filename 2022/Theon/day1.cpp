@@ -3,7 +3,7 @@
 #include <string>
 #include <vector>
 #include <sstream>
-#include "../helperfunc/readInput.h"
+#include "readInput.h"
 
 using std::vector;using std::string;
 
