@@ -1,6 +1,5 @@
 #include "inputReader.h"
 #include <iostream>
-#include <map>  
 
 //anstatt die Werte händisch zu finden, besser map zurück als Vektor formatieren und diesen sortieren
 
