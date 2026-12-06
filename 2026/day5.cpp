@@ -1,6 +1,5 @@
 #include "inputReader.h"
 #include <iostream>
-#include <unordered_map>  
 #include <sstream>
 #include <unordered_set>
 
@@ -41,9 +40,6 @@ std::vector<std::pair<int,int>> refineInput(std::string inputs){ //geht bestimmt
 
 int actInstruction (std::pair<int,int> instruction, int curr){
     if (instruction.first == 0){
-        if (curr == 0){
-            return instruction.second;
-        }
         return 10*curr + instruction.second;
     }
     if (instruction.first == 1){
@@ -92,7 +88,7 @@ void part1(const std::vector<std::string>& buttons){
                 }
             }
         }
-        thisRound = nextRound;
+        thisRound.swap(nextRound);
         nextRound.clear();
     }
 
@@ -118,7 +114,7 @@ void part2(const std::vector<std::string>& buttons){
                 }
             }
         }
-        thisRound = nextRound;
+        thisRound.swap(nextRound);
         nextRound.clear();
     }
 
